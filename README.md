@@ -260,7 +260,3 @@ This project was created as a practical networking learning exercise to develop 
 - Cisco Packet Tracer
 - Cisco IOS CLI
 - GitHub for project documentation and version control
-
----
-
-*Created as a student networking portfolio project.*
