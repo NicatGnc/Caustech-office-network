@@ -9,6 +9,7 @@ The goal of this project was to design a functional office network that supports
 The network separates departments into individual VLANs, provides centralized DHCP and DNS services, hosts an internal website, and uses two office routers for primary and backup connectivity.
 
 ## Network Topology
+![Network Topology](network%20topology.png)
 
 The office routers are connected to:
 - The core switch.
